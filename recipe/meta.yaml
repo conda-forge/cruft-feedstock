@@ -1,13 +1,13 @@
 {% set name = "cruft" %}
-{% set version = "2.16.0" %}
+{% set version = "2.17.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/cruft-{{ version }}.tar.gz
-  sha256: 184662853fbc1c16c0137fe0e9444e0cbe95e40362f5ebb2d9fae33d9223e73f
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cruft-{{ version }}.tar.gz
+  sha256: 47ee1ac48d4a6b49e805ca27f6506fba98670709be1ed6de6de661d1e7a45e27
 
 build:
   noarch: python
